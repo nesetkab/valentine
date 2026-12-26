@@ -1,0 +1,11 @@
+{
+	"name": "valentine",
+	"compatibility_date": "2026-11-01",
+	"workers_dev": false,
+	"preview_urls": false,
+	"routes": [{ "pattern": "bemyvalentine.nesetk.com", "custom_domain": true }],
+	"assets": {
+		"directory": "./build",
+		"html_handling": "auto-trailing-slash"
+	}
+}
